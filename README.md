@@ -53,7 +53,7 @@ assigned the 'Mailbox Import Export' role, planted a webshell via
 a crafted draft email attachment, and triggered the payload — 
 resulting in a Meterpreter session on the target.
 
-![proxyshell exploit success](screenshots/06-proxyshell-exploit-success-meterpreter-session.png)
+![proxyshell exploit success](screenshots/05-proxyshell-exploit-success-meterpreter-session.png)
 
 ### 6. SYSTEM-Level Access Confirmed
 Confirmed access level using getuid — returned NT AUTHORITY\SYSTEM, 
@@ -61,7 +61,7 @@ the highest privilege level on Windows. The ProxyShell exploit
 granted full system access in a single step, without needing to 
 separately escalate privileges afterward.
 
-![system access confirmed](screenshots/07-system-level-access-confirmed.png)
+![system access confirmed](screenshots/06-system-level-access-confirmed.png)
 
 ## Screenshots
 See `/screenshots` folder.
