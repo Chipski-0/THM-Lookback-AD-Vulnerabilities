@@ -28,5 +28,13 @@ Suggests the main page is restricted or missing, prompting a
 directory search for hidden content.
 
 ![403 forbidden](screenshots/02-website-403-forbidden.png)
+
+### 3. OWA Login Page Discovered
+Gobuster scan on port 443 revealed `/owa`, an Outlook Web Access 
+login page. This confirms Exchange is running and tied to Active 
+Directory — a strong target for credential-based attacks (e.g. 
+password spraying).
+
+![owa login](screenshots/03-owa-login-page.png)
 ## Screenshots
 See `/screenshots` folder.
