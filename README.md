@@ -71,5 +71,10 @@ room's hint about reconsidering earlier steps.
 
 ![root flag found](screenshots/07-root-flag-found.png)
 
+### 8. User Flag Found in dev's Desktop Folder
+Found user.txt on the dev service account's Desktop, containing 
+THM{Stop_Reading_Start_Doing}.
+
+![user flag found](screenshots/08-user-flag-found.png)
 ## Screenshots
 See `/screenshots` folder.
