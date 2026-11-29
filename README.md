@@ -63,5 +63,13 @@ separately escalate privileges afterward.
 
 ![system access confirmed](screenshots/06-system-level-access-confirmed.png)
 
+### 7. Flag Discovered in Administrator's Documents
+Searched the entire C: drive for flag files using PowerShell's 
+Get-ChildItem. Found flag.txt in C:\Users\Administrator\Documents, 
+containing THM{Looking_Back_Is_Not_Always_Bad} — a reference to the 
+room's hint about reconsidering earlier steps.
+
+![root flag found](screenshots/07-root-flag-found.png)
+
 ## Screenshots
 See `/screenshots` folder.
