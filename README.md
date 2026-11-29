@@ -43,5 +43,15 @@ thm.local and server hostname WIN-12OUO7A66M7, confirming the
 Active Directory domain to target.
 
 ![ssl certificate domain](screenshots/04-ssl-cert-domain-thm-local.png)
+
+### 5. ProxyShell Exploit Successful - Meterpreter Session Opened
+Supplied administrator@thm.local as the target email for the 
+ProxyShell exploit (CVE-2021-34473). The module successfully 
+assigned the 'Mailbox Import Export' role, planted a webshell via 
+a crafted draft email attachment, and triggered the payload — 
+resulting in a Meterpreter session (initial shell access) on the 
+target.
+
+![proxyshell exploit success](screenshots/06-proxyshell-exploit-success-meterpreter-session.png)
 ## Screenshots
 See `/screenshots` folder.
