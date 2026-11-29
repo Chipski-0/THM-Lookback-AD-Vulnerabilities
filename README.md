@@ -52,6 +52,6 @@ a crafted draft email attachment, and triggered the payload —
 resulting in a Meterpreter session (initial shell access) on the 
 target.
 
-![proxyshell exploit success](screenshots/06-proxyshell-exploit-success-meterpreter-session.png)
+![proxyshell exploit success](screenshots/05-proxyshell-exploit-success-meterpreter-session.png)
 ## Screenshots
 See `/screenshots` folder.
