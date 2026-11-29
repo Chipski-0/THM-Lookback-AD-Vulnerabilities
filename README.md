@@ -13,7 +13,13 @@ misconfigurations left behind, as a pentester or SOC analyst would.
 - Active Directory Users and Computers / PowerShell
 
 ## Findings
-(to be filled in as the lab progresses)
+
+### 1. Initial Nmap Scan
+Initial nmap scan of the target (10.48.153.255) shows three open ports: 
+80 (HTTP, IIS 10.0), 443 (HTTPS) and 3389 (RDP). Confirms the target 
+is a Windows machine.
+
+![nmap scan](screenshots/01-nmap-scan.png)
 
 ## Screenshots
 See `/screenshots` folder.
