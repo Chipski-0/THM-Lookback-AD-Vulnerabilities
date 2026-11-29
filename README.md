@@ -76,5 +76,16 @@ Found user.txt on the dev service account's Desktop, containing
 THM{Stop_Reading_Start_Doing}.
 
 ![user flag found](screenshots/08-user-flag-found.png)
+
+### 9. TODO File Reveals Misconfigurations and Valid Usernames
+Found TODO.txt on the dev service account's Desktop, written by an 
+admin. It confirms several pending security tasks: the MS Exchange 
+security update was never installed (explaining the ProxyShell 
+vulnerability), a log analyzer was left installed, and LAPS (Local 
+Administrator Password Solution) was never set up. It also reveals 
+three real usernames: joe@thm.local, carol@thm.local, and 
+dev-infrastracture-team@thm.local.
+
+![todo file findings](screenshots/09-todo-file-misconfigurations-and-users.png)
 ## Screenshots
 See `/screenshots` folder.
