@@ -36,5 +36,12 @@ Directory — a strong target for credential-based attacks (e.g.
 password spraying).
 
 ![owa login](screenshots/03-owa-login-page.png)
+
+### 4. SSL Certificate Reveals Domain Name
+SSL certificate on the OWA site reveals the internal domain name 
+thm.local and server hostname WIN-12OUO7A66M7, confirming the 
+Active Directory domain to target.
+
+![ssl certificate domain](screenshots/04-ssl-cert-domain-thm-local.png)
 ## Screenshots
 See `/screenshots` folder.
