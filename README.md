@@ -10,14 +10,17 @@ misconfigurations left behind, as a pentester or SOC analyst would.
 
 ## Tools used
 - nmap
+- gobuster
+- curl
+- Metasploit
 - Active Directory Users and Computers / PowerShell
 
 ## Findings
 
 ### 1. Initial Nmap Scan
-Initial nmap scan of the target (10.48.153.255) shows three open ports: 
-80 (HTTP, IIS 10.0), 443 (HTTPS) and 3389 (RDP). Confirms the target 
-is a Windows machine.
+Initial nmap scan of the target shows three open ports: 80 (HTTP, 
+IIS 10.0), 443 (HTTPS) and 3389 (RDP). Confirms the target is a 
+Windows machine.
 
 ![nmap scan](screenshots/01-nmap-scan.png)
 
@@ -32,8 +35,7 @@ directory search for hidden content.
 ### 3. OWA Login Page Discovered
 Gobuster scan on port 443 revealed `/owa`, an Outlook Web Access 
 login page. This confirms Exchange is running and tied to Active 
-Directory — a strong target for credential-based attacks (e.g. 
-password spraying).
+Directory — a strong target for credential-based attacks.
 
 ![owa login](screenshots/03-owa-login-page.png)
 
@@ -49,9 +51,17 @@ Supplied administrator@thm.local as the target email for the
 ProxyShell exploit (CVE-2021-34473). The module successfully 
 assigned the 'Mailbox Import Export' role, planted a webshell via 
 a crafted draft email attachment, and triggered the payload — 
-resulting in a Meterpreter session (initial shell access) on the 
-target.
+resulting in a Meterpreter session on the target.
 
-![proxyshell exploit success](screenshots/05-proxyshell-exploit-success-meterpreter-session.png)
+![proxyshell exploit success](screenshots/06-proxyshell-exploit-success-meterpreter-session.png)
+
+### 6. SYSTEM-Level Access Confirmed
+Confirmed access level using getuid — returned NT AUTHORITY\SYSTEM, 
+the highest privilege level on Windows. The ProxyShell exploit 
+granted full system access in a single step, without needing to 
+separately escalate privileges afterward.
+
+![system access confirmed](screenshots/07-system-level-access-confirmed.png)
+
 ## Screenshots
 See `/screenshots` folder.
