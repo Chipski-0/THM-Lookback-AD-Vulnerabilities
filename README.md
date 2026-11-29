@@ -21,5 +21,12 @@ is a Windows machine.
 
 ![nmap scan](screenshots/01-nmap-scan.png)
 
+### 2. Website - 403 Forbidden
+The web server (Microsoft IIS 10.0) on port 80/443 returns a 403 
+Forbidden on the root page, confirmed via both browser and curl. 
+Suggests the main page is restricted or missing, prompting a 
+directory search for hidden content.
+
+![403 forbidden](screenshots/02-website-403-forbidden.png)
 ## Screenshots
 See `/screenshots` folder.
