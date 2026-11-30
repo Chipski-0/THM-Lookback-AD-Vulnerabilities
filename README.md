@@ -106,6 +106,6 @@ tool mentioned in TODO.txt as "to be removed." A free-text Path
 field that gets executed is a strong candidate for OS command 
 injection.
 
-![test page weak credentials](screenshots/11-test-page-weak-credentials.png)
+![test page weak credentials](screenshots/11-test-page-after-login.png)
 ## Screenshots
 See `/screenshots` folder.
