@@ -87,5 +87,15 @@ three real usernames: joe@thm.local, carol@thm.local, and
 dev-infrastracture-team@thm.local.
 
 ![todo file findings](screenshots/09-todo-file-misconfigurations-and-users.png)
+
+### 10. Weak Default Credentials on /test Endpoint
+Gobuster had flagged `/test` earlier as a page protected by basic 
+authentication. Returning to it and trying the weak default 
+credentials admin:admin granted access. The page contained the 
+service user flag, the user flag, and an admin note about missing 
+Exchange security updates — matching the issue already confirmed 
+through the TODO.txt file and the ProxyShell exploit.
+
+![test page weak credentials](screenshots/10-test-page-weak-credentials.png)
 ## Screenshots
 See `/screenshots` folder.
