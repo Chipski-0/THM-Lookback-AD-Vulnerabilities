@@ -117,5 +117,14 @@ confirmed the web process runs as thm\admin, demonstrating a full
 OS command injection vulnerability.
 
 ![command injection confirmed](screenshots/12-command-injection-confirmed.png)
+
+### 13. Command Injection Confirmed - Reads Arbitrary Files
+To demonstrate real impact, the same injection technique was used 
+to read C:\Users\dev\Desktop\user.txt directly through the Log 
+Analyzer tool, successfully returning THM{Stop_Reading_Start_Doing}. 
+This confirms the command injection vulnerability allows arbitrary 
+file read as the thm\admin account.
+
+![command injection reads user flag](screenshots/13-command-injection-reads-user-flag.png)
 ## Screenshots
 See `/screenshots` folder.
