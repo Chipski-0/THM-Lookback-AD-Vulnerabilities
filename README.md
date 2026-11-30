@@ -107,5 +107,15 @@ field that gets executed is a strong candidate for OS command
 injection.
 
 ![test page weak credentials](screenshots/11-test-page-after-login.png)
+
+### 12. Command Injection in Log Analyzer Path Field
+The Log Analyzer tool on /test passes user input directly into a 
+PowerShell Get-Content() call without sanitization. By submitting 
+`test'); whoami; ('` in the Path field, the single quote was closed 
+early, allowing an injected `whoami` command to execute. The output 
+confirmed the web process runs as thm\admin, demonstrating a full 
+OS command injection vulnerability.
+
+![command injection confirmed](screenshots/12-command-injection-confirmed.png)
 ## Screenshots
 See `/screenshots` folder.
